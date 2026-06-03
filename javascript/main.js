@@ -2,22 +2,6 @@ const API_URL = "https://fakestoreapi.com/products";
 const btnShow = document.getElementById("btnShow");
 const prodRow = document.getElementById("prodRow");
 
-async function fetchData(){
-
-    try {
-        const response = await fetch(API_URL);
-        const products = await response.json(); 
-        if(!response.ok){
-            throw new Error("No se pudo completar la solicitud...")
-        }
-        
-        console.log(products);
-        return products; 
-    } catch (error) {
-        console.log(error)
-    }
-
-}
 
 btnShow.addEventListener("click", async ()=>{
     try {
